@@ -79,8 +79,8 @@ Tienda web con identidad visual propia, pensada para que comprar dulces se sient
 ### 📊 Mi actividad en GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Juandavid15&show_icons=true&theme=default&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Juandavid15&layout=compact&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JDavidF&show_icons=true&theme=default&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JDavidF&layout=compact&hide_border=true" />
 </p>
 
 > 💡 *Reemplaza `pepitosuarez3112` en las URLs de arriba por tu usuario real de GitHub para que las estadísticas se activen.*
